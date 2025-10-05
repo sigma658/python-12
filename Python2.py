@@ -1,0 +1,17 @@
+# import turtle
+# turtle.speed(4)
+# def draw_rectangle(xcor,ycor,width,height):
+#     turtle.penup()
+#     turtle.goto(xcor,ycor)
+#     turtle.pendown()
+#     turtle.setheading(0)
+#     turtle.forward(width)
+#     turtle.right(90)
+#     turtle.forward(height)
+#     turtle.right(90)
+#     turtle.forward(width)
+#     turtle.right(90)
+#     turtle.forward(height)
+#     turtle.right(90)
+# draw_rectangle(0,0,100,60)
+# turtle.done()
